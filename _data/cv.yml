@@ -50,7 +50,8 @@ cv:
           - Soo-Mook Moon
         journal: International Conference on Very Large Data Bases (VLDB 2027)
         date: 2027
-        status: to appear
+        url: https://www.vldb.org/pvldb/vol20/p798-lee.pdf
+        code_url: https://github.com/geth-sim/ethereum-mpt-key-schemes
 
       - title: "Ethane: Debloating State Data using Compact Trie for Account-based Blockchain"
         authors:
