@@ -33,6 +33,17 @@ cv:
         summary: Institute of Computer Technology
 
     Publications:
+      - title: "Peer-Audited Consensus for Decentralized Subjective Evaluation"
+        authors:
+          - Mingi Kim
+          - Sanghyeon Park
+          - "**Junmo Lee**"
+          - Yukyeong Kim
+          - Soo-Mook Moon
+        journal: ACM/SIGAPP Symposium on Applied Computing (SAC 2027)
+        date: 2027
+        status: to appear
+
       - title: "On the Performance and Storage Implications of Key Schemes for Ethereum's Merkle Patricia Trie"
         authors:
           - "**Junmo Lee**"
