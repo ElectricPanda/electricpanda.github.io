@@ -28,7 +28,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6A%75%6E%6D%6F.%6C%65%65@%73%6E%75.%61%63.%6B%72", "_blank");
+          window.open("mailto:%6A%75%6E%6D%6F.%6C%65%65.%63%73@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-scholar',
