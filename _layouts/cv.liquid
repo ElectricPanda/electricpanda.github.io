@@ -64,28 +64,36 @@ layout: default
         {% if cv.name or cv.email or cv.website %}
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">Contact Information</h3>
-            <table class="table table-cv table-sm table-borderless">
-              {% if cv.name %}
-                <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Name</b></td>
-                  <td class="p-1 pl-2 font-weight-light">{{ cv.name }}</td>
-                </tr>
-              {% endif %}
-              {% if cv.email %}
-                <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Email</b></td>
-                  <td class="p-1 pl-2 font-weight-light">{{ cv.email }}</td>
-                </tr>
-              {% endif %}
-              {% if cv.website %}
-                <tr>
-                  <td class="p-1 pr-2 font-weight-bold"><b>Website</b></td>
-                  <td class="p-1 pl-2 font-weight-light">
-                    <a href="{{ cv.website }}" target="_blank">{{ cv.website }}</a>
-                  </td>
-                </tr>
-              {% endif %}
-            </table>
+            <div class="list-group-item border-0">
+              <dl class="row mb-0 font-weight-light">
+                {% if cv.name %}
+                  <dt class="col-12 col-md-3 pl-0">Name</dt>
+                  <dd class="col-12 col-md-9">
+                    <div class="ml-1 ml-md-4">{{ cv.name }}</div>
+                  </dd>
+                {% endif %}
+                {% if cv.email %}
+                  <dt class="col-12 col-md-3 pl-0">Email</dt>
+                  <dd class="col-12 col-md-9">
+                    <div class="ml-1 ml-md-4">
+                      <a href="mailto:{{ cv.email }}">{{ cv.email }}</a>
+                      {% if page.institutional_emails.size > 0 %}(preferred){% endif %}
+                      {% for email in page.institutional_emails %}
+                        <div class="mt-1">
+                          <a href="mailto:{{ email }}">{{ email }}</a>
+                        </div>
+                      {% endfor %}
+                    </div>
+                  </dd>
+                {% endif %}
+                {% if cv.website %}
+                  <dt class="col-12 col-md-3 pl-0">Website</dt>
+                  <dd class="col-12 col-md-9">
+                    <a class="ml-1 ml-md-4" href="{{ cv.website }}" target="_blank">{{ cv.website }}</a>
+                  </dd>
+                {% endif %}
+              </dl>
+            </div>
           </div>
         {% endif %}
 
