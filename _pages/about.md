@@ -19,6 +19,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a researcher working on **blockchain systems**. My research interests include Layer-1 and Layer-2 scalability, state growth, storage efficiency, databases, security, and trusted execution environments (TEE).
+I am a Research Scientist at [Singapore Management University (SMU)](https://www.smu.edu.sg/), where I work with [Prof. Yue Duan](https://yueduan.github.io/).
 
-I received my Ph.D. in Electrical and Computer Engineering from [Seoul National University (SNU)](https://en.snu.ac.kr/) under the supervision of [Prof. Soo-Mook Moon](https://altair.snu.ac.kr/smoon/). I also earned my B.S. in Electrical and Computer Engineering from Seoul National University.
+My research focuses on **blockchain systems**, with particular interests in Layer-1 and Layer-2 scalability, state growth, and storage efficiency. I am also interested in databases, systems security, and trusted execution environments (TEEs).
+
+I received my Ph.D. in Electrical and Computer Engineering from [Seoul National University (SNU)](https://en.snu.ac.kr/) under the supervision of [Prof. Soo-Mook Moon](https://altair.snu.ac.kr/smoon/). I also earned my B.S. in Electrical and Computer Engineering from SNU.

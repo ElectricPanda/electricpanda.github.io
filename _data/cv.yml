@@ -25,12 +25,19 @@ cv:
         end_date: 2019-02
 
     Experience:
-      - company: Seoul National University
+      - company: Singapore Management University (SMU)
+        position: Research Scientist
+        location: Singapore
+        start_date: 2026-12
+        end_date: present
+        summary: School of Computing and Information Systems, with [Prof. Yue Duan](https://yueduan.github.io/)
+
+      - company: Seoul National University (SNU)
         position: Postdoctoral Researcher
         location: Seoul, South Korea
         start_date: 2026-03
         end_date: 2026-08
-        summary: Institute of Computer Technology
+        summary: Institute of Computer Technology, with [Prof. Soo-Mook Moon](https://altair.snu.ac.kr/smoon/)
 
     Publications:
       - title: "Peer-Audited Consensus for Decentralized Subjective Evaluation"
